@@ -1,0 +1,164 @@
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  background:#e6e6f6d5;
+  margin: 0;
+  padding-top: 40px;
+}
+
+h1 {
+  font-family: 'Sekuya', sans-serif;
+  font-size: 30px;
+  color: #14189be5;
+  margin: 20px 0;
+  text-align: center;
+  line-height: 1;
+}
+
+span {
+  color: #cc108ad5;
+}
+
+.body {
+  width: 300px;
+  background: #fff;
+  margin-top: 20px;
+  margin-bottom: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 10px;
+  padding: 30px 20px;
+}
+
+h2 {
+  margin-bottom: 30px;
+  font-family: 'Fjalla One', sans-serif;
+  color:#0a12e66c;
+  letter-spacing:1px;
+}
+
+.input-box {
+  position: relative;
+  width: 90%;
+  margin-bottom: 25px;
+}
+
+.input-box input {
+  width: 100%;
+  height: 40px;
+  border-radius: 15px;
+  padding: 10px;
+  border: 1px solid #e0e0e0;
+  outline: none;
+  font-weight: bold;
+}
+
+.input-box label {
+  position: absolute;
+  top: 10px;
+  left: 12px;
+  color: #999;
+  font-size: 14px;
+  transition: 0.3s;
+  background: #fff;
+  padding: 0 5px;
+  font-weight:bold;
+}
+.input-box input:focus {
+  border: 2px solid #2a47f1;
+  box-shadow: 0 0 8px rgba(42, 71, 241, 0.4);
+  transform: scale(1.03);
+}
+
+.input-box input:focus + label,
+.input-box input:valid + label {
+  top: -8px;
+  font-size: 12px;
+  color: #2f5d9f;
+}
+
+.s {
+  margin-bottom:1px;
+  font-weight:bold;
+  color:#2610ccd5;
+}
+
+#btn {
+  margin-top: 10px;
+  height: 45px;
+  width: 70%;
+  border-radius: 20px;
+  font-weight: 1000;
+  font-size: 20px;
+  background: #2a47f1d5;
+  border: none;
+  color: white;
+}
+
+#btn:hover {
+  background-color: #09af6ced;
+  transition: 0.5s;
+}
+
+#btn:active {
+  transform:scale(0.95);
+}
+
+#text {
+  margin-top: 10px;
+  color: #2a30f1d5;
+  font-size: 14px;
+}
+
+.show-pass {
+  font-size:14px;
+  font-weight:900;
+  position:relative;
+  right:60px;
+  bottom:17px;
+  color:#5d5d73d5;
+}
+.error {
+  border: 2px solid red;
+}
+.side-btn {
+  
+
+  box-shadow:0 0 10px #3095ca;
+  transform: translateY(-50%);
+  padding: 10px 15px;
+  background: #000000;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+body.dark-mode {
+  background-color: #000;
+  color: white;
+}
+
+body.dark-mode h1 {
+  color: white;
+}
+
+body.dark-mode .body {
+  background-color: #111;
+  color: white;
+}
+
+body.dark-mode input {
+  background-color: #222;
+  color: white;
+  border: 2px solid #555;
+}
+
+body.dark-mode .side-btn {
+  background-color: white;
+  color: black;
+}
+

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+  <link href="https://fonts.googleapis.com/css2?family=Fjalla+One&family=Sekuya&display=swap" rel="stylesheet">
+  
+
+  <title>Login</title>
+</head>
+
+<body>
+
+  <div class="body">
+
+    <h2>Login</h2>
+
+
+    <div class="input-box">
+      <label>ID</label>
+      <input id="ID" type="tel" required>
+    </div>
+
+    <div class="input-box">
+      <label>Password</label>
+      <input id="password" type="password" required>
+      
+    </div>
+
+    <label class="show-pass">
+      <input class="p" type="checkbox" id="check">
+      Show Password
+    </label>
+
+    <p id="mes"></p>
+    <button id="btn">Login</button>
+    
+  </div>
+  <button id="st" onclick="change();">Switch</button>
+  
+
+  
+<style>
+  input {
+    margin-bottom:20px;
+  }
+  body {
+     
+    display:flex;
+    align-items:center;
+    flex-direction:column;
+    justify-content:flex-start;
+    min-height:100vh;
+    background:rgba(255, 255, 255, 0.1);
+    background: url("https://www.netacad.com/p/ff9e491c-49be-4734-803e-a79e6e83dab1/407c875e-1b8b-11ec-9621-0242ac130003/image.png?ut=1769858076174"); no-repeat center center;
+
+   
+   background-size:950px 930px;
+   background-repeat: no-repeat;
+   background-position:70% center;
+  border-radius: 15px;
+  padding: 20px;
+  }
+
+.body {
+  background: rgba(255, 255, 255, 0.1); 
+ backdrop-filter:blur(12px);
+webkit-backdrop-filter:blur(12px);
+  border-radius: 15px;
+  padding: 20px;
+  position:relative;
+  top:100px;
+  width:80%;
+  height:50vh;
+  align-items:center;
+  display: flex;
+  flex-direction: column;
+  
+}
+input {
+  border:none;
+  color:white;
+  border-bottom: 2px solid #000000;
+  outline:none;
+  background:transparent;
+  width:100%;
+  text-align: left;
+}
+input:focus {
+    border-bottom: 2px solid #00aaff;
+}
+h2 {
+  color:white;
+  
+}
+label {
+  color:white;
+}
+#btn {
+  width:50%;
+  height:40px;
+  border:none;
+  border-radius:20px;
+  font-weight:bold;
+}
+.input-box label {
+  margin-bottom: 5px;
+  text-align: left;     
+  color: white;
+  font-size: 14px;
+} .input-box {
+display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+.show-pass {
+  font-size:12px;
+  position: relative;
+  right:80px;
+  bottom:17px;
+  text-align: left;
+}
+#ID {
+  margin-bottom:40px;
+}
+#password {
+  margin-bottom:30px;
+}
+.p {
+  position:relative;
+  right:50px;
+}
+#btn:active {
+  transform:scale(0.97);
+  cursor: pointer;
+  
+}
+@keyframes shake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  50% { transform: translateX(5px); }
+  75% { transform: translateX(-5px); }
+  100% { transform: translateX(0); }
+}
+
+.shake {
+  animation: shake 0.3s;
+}
+#st {
+  width:20%;
+  border-radius:20px;
+  margin-top:150px;
+}
+</style>
+  <script>
+    let btn = document.getElementById("btn");
+
+btn.addEventListener("click", function () {
+
+  let ID = document.getElementById("ID");
+  let password = document.getElementById("password");
+  let mes = document.getElementById("mes");
+
+  if (ID.value.trim() === "" || password.value.trim() === "") {
+     ID.classList.add("shake");
+    password.classList.add("shake");
+    setTimeout(() => {
+      ID.classList.remove("shake");
+      password.classList.remove("shake");
+    }, 300);
+    ID.style.borderBottom = "1px solid red";
+    password.style.borderBottom = "1px solid red";
+
+    mes.innerHTML = "Please Enter all fields";
+    mes.style.color = "red";
+
+    return; 
+
+  } else {
+
+    ID.style.borderBottom = "2px solid #00aaff";
+    password.style.borderBottom = "2px solid #00aaff";
+
+    mes.innerHTML = "";
+
+    window.location.href = "home.html";
+  }
+});
+ function change() {
+   window.location.href = "Felo.html";
+ }
+  </script>
+
+</body>
+</html>
